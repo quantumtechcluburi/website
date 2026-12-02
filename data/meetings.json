@@ -53,14 +53,24 @@
       "note": "Thanksgiving week · Meetings resume the following Tuesday December 1st"
     },
     {
-      "title": "Guest Speaker: Brendon Lucas",
+      "title": "Guest Speaker: Brendon Lucas · Part 1",
       "datetime": "2026-12-01T17:00:00-05:00",
       "endDatetime": "2026-12-01T18:00:00-05:00",
       "format": "In person",
       "location": "Room 040",
       "locationDetail": "URI Engineering Building",
       "speaker": "Brendon Lucas · Graduate Student, Physics",
-      "topic": "Introduction to Quantum Information Science: Qubits, Quantum Gates, and Quantum Computation"
+      "topic": "Introduction to Quantum Information Science: Qubits, Quantum Gates, and Quantum Computation (Part 1)"
+    },
+    {
+      "title": "Guest Speaker: Brendon Lucas · Part 2",
+      "datetime": "2026-12-08T17:00:00-05:00",
+      "endDatetime": "2026-12-08T18:00:00-05:00",
+      "format": "In person",
+      "location": "Room 040",
+      "locationDetail": "URI Engineering Building",
+      "speaker": "Brendon Lucas · Graduate Student, Physics",
+      "topic": "Introduction to Quantum Information Science: Qubits, Quantum Gates, and Quantum Computation (Part 2)"
     }
   ]
 }

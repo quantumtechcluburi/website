@@ -71,6 +71,18 @@
       "locationDetail": "URI Engineering Building",
       "speaker": "Brendon Lucas · Graduate Student, Physics",
       "topic": "Introduction to Quantum Information Science: Qubits, Quantum Gates, and Quantum Computation (Part 2)"
+    },
+    {
+      "title": "No meeting December 15",
+      "datetime": "2026-12-15T17:00:00-05:00",
+      "status": "cancelled",
+      "note": "Finals week · Meetings resume Spring 2027 semester"
+    },
+    {
+      "title": "No meetings until Spring 2027",
+      "datetime": "2027-01-26T17:00:00-05:00",
+      "status": "cancelled",
+      "note": "Meetings resume Spring 2027 semester · Schedule announced in January"
     }
   ]
 }
